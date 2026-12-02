@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         osu! download button in beatmap discussions
 // @namespace    https://github.com/Hiviexd/osu-dl-button-in-discussions
-// @version      1.2.1
+// @version      1.3
 // @description  because who uses the beatmap info button anyways
 // @author       Hivie
 // @downloadURL  https://github.com/Hiviexd/osu-dl-button-in-discussions/raw/main/script.user.js
@@ -11,6 +11,9 @@
 // @run-at document-end
 // ==/UserScript==
 
+console.log("osu! download button in beatmap discussions is deprecated (native download button exists now). please uninstall this userscript.");
+
+/*
 var zGbl_DOM_ChangeTimer = '';
 var bGbl_ChangeEventListenerInstalled = false;
 
@@ -42,3 +45,4 @@ function HandleDOM_ChangeWithDelay (zEvent){
     }
     zGbl_DOM_ChangeTimer = setTimeout (function() { changeButton (); }, 222); //-- 222 milliseconds
 }
+*/
